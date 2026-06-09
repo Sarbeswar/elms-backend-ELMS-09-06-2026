@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ELMS.API", "ELMS.API\ELMS.API.csproj", "{67CC5D3E-28F0-43FB-B002-787C756AD54B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ELMS.Domain", "ELMS.Domain\ELMS.Domain.csproj", "{61083169-507A-4794-A933-7AD1AE1AB37D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ELMS.Infrastructure", "ELMS.Infrastructure\ELMS.Infrastructure.csproj", "{76629232-A9CF-44EE-9231-2D6798B6C459}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ELMS.Application", "ELMS.Application\ELMS.Application.csproj", "{12801D31-5513-406E-8F11-FC5D13AEBCEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ELMS.Test", "ELMS.Test\ELMS.Test.csproj", "{8E6FD2FF-A2DE-4971-8079-65F420103869}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67CC5D3E-28F0-43FB-B002-787C756AD54B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67CC5D3E-28F0-43FB-B002-787C756AD54B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67CC5D3E-28F0-43FB-B002-787C756AD54B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67CC5D3E-28F0-43FB-B002-787C756AD54B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61083169-507A-4794-A933-7AD1AE1AB37D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61083169-507A-4794-A933-7AD1AE1AB37D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61083169-507A-4794-A933-7AD1AE1AB37D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61083169-507A-4794-A933-7AD1AE1AB37D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76629232-A9CF-44EE-9231-2D6798B6C459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76629232-A9CF-44EE-9231-2D6798B6C459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76629232-A9CF-44EE-9231-2D6798B6C459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76629232-A9CF-44EE-9231-2D6798B6C459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12801D31-5513-406E-8F11-FC5D13AEBCEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12801D31-5513-406E-8F11-FC5D13AEBCEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12801D31-5513-406E-8F11-FC5D13AEBCEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12801D31-5513-406E-8F11-FC5D13AEBCEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E6FD2FF-A2DE-4971-8079-65F420103869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E6FD2FF-A2DE-4971-8079-65F420103869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E6FD2FF-A2DE-4971-8079-65F420103869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E6FD2FF-A2DE-4971-8079-65F420103869}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {63DCDD5F-E804-4B88-B989-2BBD4A406A6F}
+	EndGlobalSection
+EndGlobal
